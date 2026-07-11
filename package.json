@@ -1,0 +1,11 @@
+{
+  "name": "maintainiq-monorepo",
+  "version": "1.0.0",
+  "description": "MaintainIQ Monorepo - SMIT Final Hackathon",
+  "scripts": {
+    "start": "node start.js",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "dev": "node start.js"
+  }
+}

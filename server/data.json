@@ -1,0 +1,134 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "username": "admin",
+      "password": "$2a$10$rUTiiqEGB.kZHZZmKj3k7.2G2y1jnGPloh88EtpDFdopBAtAhb3/i",
+      "role": "Admin",
+      "name": "System Administrator",
+      "contact": "admin@maintainiq.com"
+    },
+    {
+      "id": "usr_tech1",
+      "username": "tech1",
+      "password": "$2a$10$1phxQkCuR7y9ujdYToN1eu7XZLyFKeDs9VNtQ66FuQesiHXiy2AZ.",
+      "role": "Technician",
+      "name": "John Doe (Electrician)",
+      "contact": "john.doe@maintainiq.com"
+    },
+    {
+      "id": "usr_tech2",
+      "username": "tech2",
+      "password": "$2a$10$1phxQkCuR7y9ujdYToN1eu7XZLyFKeDs9VNtQ66FuQesiHXiy2AZ.",
+      "role": "Technician",
+      "name": "Jane Smith (AC specialist)",
+      "contact": "jane.smith@maintainiq.com"
+    }
+  ],
+  "assets": [
+    {
+      "id": "ast_1",
+      "code": "AST-101",
+      "name": "Classroom Projector 01",
+      "category": "Electronics",
+      "location": "Room 204 (Second Floor)",
+      "condition": "Good",
+      "status": "Operational",
+      "lastServiceDate": "2026-06-15",
+      "nextServiceDate": "2026-09-15",
+      "assignedTechnicianId": "usr_tech1"
+    },
+    {
+      "id": "ast_2",
+      "code": "AST-102",
+      "name": "Split Air Conditioner 02",
+      "category": "HVAC",
+      "location": "Main Exhibition Hall",
+      "condition": "Fair",
+      "status": "Operational",
+      "lastServiceDate": "2026-05-10",
+      "nextServiceDate": "2026-08-10",
+      "assignedTechnicianId": "usr_tech2"
+    },
+    {
+      "id": "ast_3",
+      "code": "AST-103",
+      "name": "Server Rack Switch A",
+      "category": "Networking",
+      "location": "Server Room (Basement)",
+      "condition": "Excellent",
+      "status": "Operational",
+      "lastServiceDate": "2026-07-01",
+      "nextServiceDate": "2026-10-01",
+      "assignedTechnicianId": "usr_tech1"
+    },
+    {
+      "id": "ast_4",
+      "code": "AST-104",
+      "name": "Water Dispenser F1",
+      "category": "Plumbing",
+      "location": "Student Cafeteria",
+      "condition": "Fair",
+      "status": "Operational",
+      "lastServiceDate": "2026-04-20",
+      "nextServiceDate": "2026-07-20",
+      "assignedTechnicianId": ""
+    },
+    {
+      "id": "ast_5",
+      "code": "AST-105",
+      "name": "Laboratory Microscope 04",
+      "category": "Lab Equipment",
+      "location": "Biology Lab (Third Floor)",
+      "condition": "Good",
+      "status": "Operational",
+      "lastServiceDate": "2026-06-01",
+      "nextServiceDate": "2026-12-01",
+      "assignedTechnicianId": ""
+    }
+  ],
+  "issues": [],
+  "maintenance": [],
+  "history": [
+    {
+      "id": "hist_va71yangy",
+      "assetCode": "AST-101",
+      "date": "2026-07-11",
+      "action": "Asset Registered",
+      "actorName": "System Administrator",
+      "issueId": null
+    },
+    {
+      "id": "hist_slg211yf2",
+      "assetCode": "AST-102",
+      "date": "2026-07-11",
+      "action": "Asset Registered",
+      "actorName": "System Administrator",
+      "issueId": null
+    },
+    {
+      "id": "hist_85c8tgz79",
+      "assetCode": "AST-103",
+      "date": "2026-07-11",
+      "action": "Asset Registered",
+      "actorName": "System Administrator",
+      "issueId": null
+    },
+    {
+      "id": "hist_5jkghc62j",
+      "assetCode": "AST-104",
+      "date": "2026-07-11",
+      "action": "Asset Registered",
+      "actorName": "System Administrator",
+      "issueId": null
+    },
+    {
+      "id": "hist_j1pjfvt1a",
+      "assetCode": "AST-105",
+      "date": "2026-07-11",
+      "action": "Asset Registered",
+      "actorName": "System Administrator",
+      "issueId": null
+    }
+  ]
+}
